@@ -1,0 +1,16 @@
+# SETUP INSTALLATION
+
+# from: ~/Documents/workspace/whisper/faster-whisper
+python -m venv .venv
+
+# Git Bash activation (note the word: source)
+source .venv/Scripts/activate
+# prompt should change; verify we're using venv’s Python
+which python
+python -m pip --version
+
+# now safely upgrade tooling *inside the venv*
+python -m pip install --upgrade pip setuptools wheel
+pip install .[dev]
+
+python -m pip install --upgrade "ctranslate2>=4.6.0" faster-whisper nvidia-cuda-runtime-cu12 nvidia-cublas-cu12

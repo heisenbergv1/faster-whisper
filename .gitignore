@@ -4,12 +4,44 @@
 *.pyd
 __pycache__/
 
-# Distribution / Packaging
-venv/
-
 # Unit Test
 .pytest_cache/
 
 # Ignore IDE, Editor Files
 .idea/
 .vscode/
+*._gitignore*
+
+*.egg-info
+
+
+# Packaging / build artifacts
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+
+# Local config / OS cruft
+*.log
+.DS_Store
+Thumbs.db
+
+# Tool caches (optional but common)
+.hypothesis/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Project-specific (optional)
+# Hugging Face cache (if you don’t want model blobs in repo)
+# ~/.cache/huggingface lives outside the repo; if you keep a local cache folder in-tree, ignore it:
+huggingface/
